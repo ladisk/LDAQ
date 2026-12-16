@@ -79,6 +79,7 @@ telops = [
 
 [project.urls]
 homepage = "https://github.com/ladisk/LDAQ"
+Ladisk = "https://www.ladisk.si/?what=incfl&flnm=software.php"
 documentation = "https://ldaq.readthedocs.io/en/latest/"
 source = "https://github.com/ladisk/LDAQ"
 

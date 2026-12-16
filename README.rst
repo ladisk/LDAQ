@@ -7,6 +7,8 @@ What is LDAQ?
 LDAQ stands for **L**\ ightweight **D**\ ata **A**\ c\ **Q**\ uisition, a Python-based toolkit designed to make data collection seamless and efficient. Whether you're a researcher, engineer, or hobbyist, LDAQ offers a powerful yet user-friendly platform to gather 
 data from a wide range of hardware sources.
 
+Developed at `Ladisk <https://www.ladisk.si>`_, the Laboratory for Dynamics of Machines and Structures, University of Ljubljana, Faculty of Mechanical Engineering. For research and industrial collaboration, see `Work with us <https://www.ladisk.si/?what=incfl&flnm=industry_en.php>`_; more open-source tools: `ladisk.si software <https://www.ladisk.si/?what=incfl&flnm=software.php>`_.
+
 .. image:: /docs/source/images/FRF_visualization.gif
    :alt: frf_visualization
 
